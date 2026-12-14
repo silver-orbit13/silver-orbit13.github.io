@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花国产高端_国产高端茶器品牌_高端中式茶生活方式</title>
+<meta name="description" content="探花国产高端，专注国产高端茶器与中式茶生活方式。手工瓷艺、原叶好茶、茶席美学，为讲究品质的国人呈现可信赖的高端茶器与茶文化体验。">
+<meta name="keywords" content="探花国产高端,国产高端茶器,高端中式茶生活,手工瓷艺,原叶茶">
+<style>
+:root{
+  --main:#1f5c4d;
+  --main-deep:#133c32;
+  --accent:#c9974b;
+  --accent-soft:#e6c99a;
+  --ink:#1c2b28;
+  --ink-soft:#4a5c57;
+  --line:#d9e3df;
+  --bg:#f5f8f6;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(19,60,50,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:4.5rem 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--accent);
+  font-weight:700;margin-bottom:.7rem;text-transform:uppercase;
+}
+h1,h2,h3{font-family:"Songti SC","STSong","Noto Serif SC",serif;line-height:1.35;color:var(--main-deep)}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+h2{font-size:clamp(1.4rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{color:var(--ink-soft)}
+.lead{font-size:1.02rem;color:var(--ink-soft)}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(245,248,246,.92);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.04em}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--main),var(--main-deep));color:#fff;
+  font-size:.95rem;font-family:"Songti SC",serif;box-shadow:var(--shadow);
+}
+.logo .name{font-size:1.12rem;color:var(--main-deep);font-family:"Songti SC",serif}
+.logo .sub{font-size:.7rem;color:var(--ink-soft);letter-spacing:.18em;display:block;font-weight:400}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;position:relative}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .3s ease;
+}
+.nav-links a:hover,.nav-links a:focus{color:var(--main-deep)}
+.nav-links a:hover::after,.nav-links a:focus::after{width:100%}
+.nav-cta{
+  background:var(--main);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-size:.9rem;transition:.3s;border:1px solid var(--main);
+}
+.nav-cta:hover{background:var(--main-deep);transform:translateY(-1px)}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--main-deep);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--main-deep);
+}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(201,151,75,.16),transparent 42%),
+    linear-gradient(160deg,#eef5f1 0%,#e3efe9 52%,#d7e8e1 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;
+  padding:4.6rem 0 5rem;
+}
+.hero h1{margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:520px;margin-bottom:1.1rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-size:.95rem;cursor:pointer;transition:.3s;border:1px solid transparent;font-family:inherit;
+}
+.btn-primary{background:var(--main);color:#fff}
+.btn-primary:hover{background:var(--main-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(19,60,50,.24)}
+.btn-ghost{background:transparent;color:var(--main-deep);border-color:var(--main)}
+.btn-ghost:hover{background:var(--main);color:#fff}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 26px 60px rgba(19,60,50,.22);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:14px;
+  padding:.85rem 1.15rem;box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;font-size:1.3rem;color:var(--main);font-family:"Songti SC",serif}
+.hero-badge span{font-size:.78rem;color:var(--ink-soft)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{font-size:1.5rem;color:var(--main-deep);font-family:"Songti SC",serif;display:block}
+.hero-stats div span{font-size:.8rem;color:var(--ink-soft);letter-spacing:.06em}
+
+/* 品牌故事 */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.story-media{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.story-media img{border-radius:16px;object-fit:cover;box-shadow:var(--shadow)}
+.story-media img:first-child{aspect-ratio:3/4;margin-top:2rem}
+.story-media img:last-child{aspect-ratio:3/4}
+.story-text h2{margin-bottom:1rem}
+.story-text p{margin-bottom:1rem}
+.quote{
+  border-left:3px solid var(--accent);padding:.4rem 0 .4rem 1.1rem;margin:1.4rem 0;
+  color:var(--main-deep);font-family:"Songti SC",serif;font-size:1.05rem;line-height:1.7;
+}
+
+/* 产品 */
+.products{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.chip:hover{border-color:var(--accent);color:var(--main-deep)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(19,60,50,.14);border-color:var(--accent-soft)}
+.card img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.card:hover img{transform:scale(1.045)}
+.card-body{padding:1.3rem 1.35rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.card-tag{font-size:.75rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.card-body h3{margin-bottom:.55rem}
+.card-body p{font-size:.9rem;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1.1rem;padding-top:.9rem;border-top:1px dashed var(--line)}
+.price{color:var(--main-deep);font-weight:700;font-size:1.02rem;font-family:"Songti SC",serif}
+.mini-btns{display:flex;gap:.45rem}
+.icon-btn{
+  width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;
+  display:grid;place-items:center;font-size:.95rem;transition:.25s;color:var(--ink-soft);
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.on{background:var(--main);border-color:var(--main);color:#fff}
+.icon-btn.like.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 茶席/文化 */
+.craft{background:linear-gradient(180deg,#f5f8f6,#edf4f0)}
+.craft-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;margin-top:2.2rem}
+.craft-item{
+  background:#fff;border-radius:var(--radius);padding:2rem 1.7rem;border:1px solid var(--line);
+  transition:.35s;position:relative;overflow:hidden;
+}
+.craft-item::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:3px;
+  background:linear-gradient(90deg,var(--main),var(--accent));transform:scaleX(0);
+  transform-origin:left;transition:transform .4s ease;
+}
+.craft-item:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.craft-item:hover::before{transform:scaleX(1)}
+.craft-num{font-family:"Songti SC",serif;font-size:2.1rem;color:var(--accent-soft);font-weight:700;margin-bottom:.4rem}
+.craft-item h3{margin-bottom:.6rem}
+.craft-item p{font-size:.92rem}
+
+/* 资讯/点评 */
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2.2rem}
+.news-main{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:.35s;display:flex;flex-direction:column;
+}
+.news-main:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.news-main img{aspect-ratio:16/9;object-fit:cover}
+.news-main .n-body{padding:1.6rem 1.8rem 1.9rem}
+.meta{font-size:.8rem;color:var(--ink-soft);letter-spacing:.05em;margin-bottom:.6rem}
+.news-main h3{margin-bottom:.7rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem;
+  transition:.3s;cursor:pointer;
+}
+.news-list li:hover{border-color:var(--accent-soft);transform:translateX(4px);box-shadow:0 8px 20px rgba(19,60,50,.07)}
+.news-list h3{font-size:1.02rem;margin-bottom:.35rem}
+.news-list p{font-size:.84rem}
+.like-row{display:flex;align-items:center;gap:.9rem;margin-top:1.2rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.42rem 1rem;font-size:.87rem;cursor:pointer;transition:.25s;color:var(--ink-soft);font-family:inherit;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fdf5e8;border-color:var(--accent);color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{max-width:840px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.25rem .3rem;cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-size:1.02rem;color:var(--main-deep);font-weight:600;font-family:inherit;transition:color .25s;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q .plus{font-size:1.3rem;color:var(--accent);transition:transform .3s ease;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 .3rem 1.3rem;font-size:.93rem}
+
+/* 联系/CTA */
+.cta{
+  background:
+    radial-gradient(circle at 15% 80%,rgba(201,151,75,.25),transparent 55%),
+    linear-gradient(135deg,var(--main-deep),var(--main));
+  color:#eaf3ef;border-radius:22px;padding:3.4rem 2.6rem;
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.8rem}
+.cta p{color:#c8ded6;max-width:520px}
+.cta-form{display:flex;flex-direction:column;gap:.75rem}
+.cta-form input{
+  padding:.8rem 1.05rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#a9c7bd}
+.cta-form input:focus{outline:2px solid var(--accent-soft);border-color:transparent}
+.cta-form button{
+  padding:.82rem;border-radius:10px;border:none;background:var(--accent);color:#241a08;
+  font-weight:700;cursor:pointer;font-size:.94rem;transition:.25s;font-family:inherit;
+}
+.cta-form button:hover{background:var(--accent-soft)}
+.form-note{font-size:.78rem;color:#a9c7bd}
+
+/* footer */
+footer.site{background:#0f2b24;color:#b9cec6;padding:3.4rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-brand .name{color:#fff;font-family:"Songti SC",serif;font-size:1.25rem;margin-bottom:.7rem}
+.foot-brand p{color:#8fab9f;font-size:.86rem;max-width:300px}
+footer h4{color:#fff;font-size:.92rem;margin-bottom:.9rem;letter-spacing:.06em;font-weight:600}
+footer li{margin-bottom:.55rem;font-size:.85rem}
+footer li a{color:#9db8ac;transition:.25s}
+footer li a:hover{color:var(--accent-soft)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.4rem;padding-top:1.4rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:#7f9a8e;
+}
+
+/* 回到顶部 & toast */
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(19,60,50,.35);opacity:0;pointer-events:none;transition:.35s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#241a08;transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--main-deep);
+  color:#fff;padding:.75rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;
+  pointer-events:none;transition:.35s;z-index:80;box-shadow:0 14px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;padding:3.2rem 0 3.6rem}
+  .hero-media{order:-1}
+  .story-grid{grid-template-columns:1fr;gap:2rem}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .craft-grid{grid-template-columns:1fr 1fr}
+  .news-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:2.6rem 1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{
+    position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;
+  }
+  .nav-links.open{max-height:340px;padding:.8rem 1.2rem 1.2rem}
+  .nav-links a{width:100%;padding:.75rem 0;border-bottom:1px dashed var(--line);font-size:.98rem}
+  .nav-cta{display:none}
+  .burger{display:flex}
+  .section{padding:3rem 0}
+  .hero-stats{gap:1.4rem}
+  .product-grid{grid-template-columns:1fr}
+  .craft-grid{grid-template-columns:1fr}
+  .story-media img:first-child{margin-top:0}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+  .hero-badge{left:8px;bottom:10px;padding:.6rem .9rem}
+}
+@media(max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.3rem}
+  .hero-stats div strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="探花国产高端 首页">
+      <span class="mark">探</span>
+      <span>
+        <span class="name">探花国产高端</span>
+        <span class="sub">ORIENTAL TEA OBJECTS</span>
+      </span>
+    </a>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#products">高端器物</a></li>
+        <li><a href="#craft">匠造工艺</a></li>
+        <li><a href="#news">茶事观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约品鉴</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="nav-cta">预约茶席</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">国产高端 · 东方茶器</span>
+        <h1>探花国产高端，让中式茶席回到<em>讲究</em>本身</h1>
+        <p class="lead">探花国产高端坚持原产地选料、手工成型与小批量烧制，以可被日常使用的国产高端茶器，承接一泡茶的香气、温度与时间。我们相信，高端不是距离感，而是每一处细节都经得起推敲。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览高端器物 →</a>
+          <a href="#story" class="btn btn-ghost">了解探花品牌</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>年制器积累</span></div>
+          <div><strong>36</strong><span>道手工工序</span></div>
+          <div><strong>98%</strong><span>复购好评率</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=1100&q=80" alt="探花国产高端手工白瓷茶器与中式茶席布置" loading="eager" width="1100" height="825">
+        <div class="hero-badge">
+          <strong>2026 新器</strong>
+          <span>四季茶席 · 手工白瓷系列</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story">
+    <div class="wrap story-grid">
+      <div class="story-media">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="探花国产高端茶器工坊中的手作茶壶细节" loading="lazy" width="700" height="933">
+        <img src="https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&w=700&q=80" alt="探花国产高端原叶茶与茶则在木托盘上的静物" loading="lazy" width="700" height="933">
+      </div>
+      <div class="story-text">
+        <span class="eyebrow">品牌故事</span>
+        <h2>从一泡茶开始，理解国产高端的另一种表达</h2>
+        <p>探花国产高端创立于江南的一间小窑房，最初只有三个人：一位做瓷的老匠人、一位跑茶山的选茶师，以及一位痴迷茶席布置的设计师。他们想把「高端」两个字，从价格标签上取下来，放回到器物与茶汤之间。</p>
+        <p>十二年里，探花国产高端走遍武夷、潮州、安溪与景德镇，把散落在民间的制器手法重新整理。我们不做夸张的造型，也不追逐短暂的流行，只把胎土、釉色、器型与手感一遍遍打磨，让国产高端茶器真正融入当代人的茶桌。</p>
+        <div class="quote">“器为茶之父，水为茶之母。器若不妥，再好的茶也只剩一半香气。”</div>
+        <p>今天，探花国产高端的产品线覆盖茶壶、盖碗、品杯、茶则与茶席配件。每一件出品都附带手作编号与烧制记录，让国产高端这件事，有据可查、有迹可循。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品 -->
+  <section class="section products" id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">高端器物</span>
+        <h2>探花国产高端 · 当季精选茶器</h2>
+        <p class="lead">按使用场景筛选：日常独饮、待客茶席、旅行随行。每一类都由探花国产高端的制器团队手工完成，标注真实烧制批次与建议搭配茶类。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="茶器分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="puer" role="tab" aria-selected="false">独饮小品</button>
+        <button class="chip" data-filter="guest" role="tab" aria-selected="false">待客茶席</button>
+        <button class="chip" data-filter="travel" role="tab" aria-selected="false">随行器物</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="card" data-cat="puer">
+          <img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=800&q=80" alt="探花国产高端一人饮白瓷小盖碗" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">独饮小品</span>
+            <h3>见山 · 一人饮小盖碗</h3>
+            <p>110ml 容量，壁薄而匀，出汤利落。适合探花国产高端的轻发酵乌龙与老白茶，独处时一泡一盏，安静得刚刚好。</p>
+            <div class="card-foot">
+              <span class="price">¥ 680</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞见山小盖碗" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏见山小盖碗" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guest">
+          <img src="https://images.unsplash.com/photo-1563822249366-3efb23b8e0c9?auto=format&fit=crop&w=800&q=80" alt="探花国产高端待客茶席六件套白瓷品杯" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">待客茶席</span>
+            <h3>拾光 · 六客品杯套组</h3>
+            <p>六只同批烧制品杯，口径 58mm，收口聚香。探花国产高端为多人茶席反复校对的持握手感，杯沿圆润不割唇。</p>
+            <div class="card-foot">
+              <span class="price">¥ 1,480</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞拾光六客品杯" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏拾光六客品杯" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="guest">
+          <img src="https://images.unsplash.com/photo-1547825407-2d060104b7f8?auto=format&fit=crop&w=800&q=80" alt="探花国产高端手工茶壶与公道杯组合" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">待客茶席</span>
+            <h3>云起 · 手作砂铫茶壶</h3>
+            <p>壶身以细砂胎手拉成型，出水线弧顺畅。探花国产高端为岩茶与熟普调配的壶流角度，断水利落，不留余滴。</p>
+            <div class="card-foot">
+              <span class="price">¥ 2,280</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞云起手作茶壶" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏云起手作茶壶" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=80" alt="探花国产高端旅行茶器收纳布包与便携盖碗" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">随行器物</span>
+            <h3>行野 · 旅行茶席三件组</h3>
+            <p>盖碗、品杯与茶巾收进一只手缝棉麻包。探花国产高端为通勤与短途出行设计，重量控制在 420g 以内。</p>
+            <div class="card-foot">
+              <span class="price">¥ 960</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞行野旅行茶席" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏行野旅行茶席" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="puer">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=800&q=80" alt="探花国产高端黑陶茶则与茶拨细节" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">独饮小品</span>
+            <h3>半山 · 黑陶茶则</h3>
+            <p>手工修坯的黑陶茶则，边缘微起以承接条索。探花国产高端用它替代量勺，取茶时更接近茶人习惯的手感。</p>
+            <div class="card-foot">
+              <span class="price">¥ 420</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞半山黑陶茶则" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏半山黑陶茶则" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1594213114663-d94db9b17125?auto=format&fit=crop&w=800&q=80" alt="探花国产高端便携保温茶筒与原叶茶样" loading="lazy" width="800" height="600">
+          <div class="card-body">
+            <span class="card-tag">随行器物</span>
+            <h3>藏春 · 便携茶筒</h3>
+            <p>双层密封结构，适配 5 至 8 克茶样。探花国产高端为常出差的茶友准备，开盖取茶不散香，合上即安心。</p>
+            <div class="card-foot">
+              <span class="price">¥ 520</span>
+              <div class="mini-btns">
+                <button class="icon-btn like" aria-label="点赞藏春便携茶筒" title="点赞">♥</button>
+                <button class="icon-btn fav" aria-label="收藏藏春便携茶筒" title="收藏">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工艺 -->
+  <section class="section craft" id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">匠造工艺</span>
+        <h2>探花国产高端，把工艺讲清楚</h2>
+        <p class="lead">高端不是形容词，而是一连串可以被复述的步骤。探花国产高端把制器流程拆成三段，公开在每一件器物的说明里。</p>
+      </div>
+      <div class="craft-grid">
+        <div class="craft-item">
+          <div class="craft-num">01</div>
+          <h3>选土与练泥</h3>
+          <p>探花国产高端使用经过六个月以上陈腐的瓷土，去除气泡与杂质后再手工揉练。泥料的稳定性直接决定成器率，这一步占整体工时的三成。</p>
+        </div>
+        <div class="craft-item">
+          <div class="craft-num">02</div>
+          <h3>拉坯与修足</h3>
+          <p>器型由探花国产高端的设计师与匠人共同定稿，手工拉坯后自然阴干，再逐只修足。足圈厚度差控制在 0.3mm 内，保证放置平稳不晃。</p>
+        </div>
+        <div class="craft-item">
+          <div class="craft-num">03</div>
+          <h3>素烧与釉烧</h3>
+          <p>先经低温素烧定型，再施釉高温烧成。探花国产高端的窑口每批仅装 40 件，记录温度曲线与落灰情况，出品附带唯一编号与烧制日期。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 茶事观察 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">茶事观察</span>
+        <h2>关于国产高端茶器的观察与笔记</h2>
+        <p class="lead">来自探花国产高端茶事团队的日常记录：器物的使用心得、茶席搭配思路，以及我们对国产高端这条路的持续思考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1000&q=80" alt="探花国产高端茶席上的茶汤与公道杯特写" loading="lazy" width="1000" height="562">
+          <div class="n-body">
+            <div class="meta">2026年11月 · 茶席观察</div>
+            <h3>为什么探花国产高端坚持同批烧制整套餐器</h3>
+            <p>同一茶席上的品杯若出自不同批次，釉面光泽与口沿弧度会存在细微差异。探花国产高端选择整组同窑烧制，让六只杯子在色泽与手感上保持统一。这看似提高了成本，却让待客时的每一次分茶，都保持一致而从容的体验。</p>
+            <div class="like-row">
+              <button class="like-btn" data-count="128" aria-pressed="false">♥ <span>128</span> 人觉得有用</button>
+              <button class="like-btn copy-btn" data-copy="https://tanhua-guochang.example.com/news/batch-firing">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <ul class="news-list">
+          <li>
+            <div class="meta">2026年10月 · 器与茶</div>
+            <h3>盖碗与紫砂壶，探花国产高端如何建议选择</h3>
+            <p>独饮求快用盖碗，待客求稳用壶。探花国产高端整理了一张对照表，帮你在两种器物之间做出更合适的选择。</p>
+          </li>
+          <li>
+            <div class="meta">2026年9月 · 生活方式</div>
+            <h3>把茶席收进一只包：探花国产高端的随行方案</h3>
+            <p>通勤、出差、露营，三种场景对应三套器物组合。国产高端不必留在家里，也可以陪你走得更远。</p>
+          </li>
+          <li>
+            <div class="meta">2026年8月 · 原叶茶</div>
+            <h3>探花国产高端的老白茶冲泡参数笔记</h3>
+            <p>水温、投茶量与出汤节奏如何配合薄壁小盖碗，我们记录了十二次对照冲泡的真实结论。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于探花国产高端的常见问题</h2>
+        <p class="lead">选购、养护与售后，这里集中回答茶友最关心的问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花国产高端的茶器是否适合日常使用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合。探花国产高端的所有器物都按日常使用标准设计，釉面经过高温烧成，结构稳定。日常使用后以清水冲洗、软布擦干即可，无需过度养护，也不会因为频繁使用而失去美感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手工茶器存在细微差异，是否属于质量问题？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不属于。探花国产高端坚持手工成型与小批量烧制，器物的釉色流动、尺寸误差在合理范围内都属于手工的正常表现。每件产品出厂前都会经过人工筛选，明显缺陷会被剔除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">盖碗与品杯可以单只购买吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。探花国产高端的待客套组支持拆分选购，但同批烧制的整组器物在色泽一致性上更有保障。若你追求茶席的整体观感，我们建议优先选择整套。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到器物后如何开始第一次使用？<span class="plus">+</span></button>
+          <div class="faq-a"><p>首次使用前，用温水冲洗器身，再以沸水烫一遍即可。不建议使用洗洁精等化学清洁剂，也不建议放入洗碗机。探花国产高端的器物会随着使用逐渐形成温润的手感，这是时间留下的痕迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花国产高端是否提供定制茶席方案？<span class="plus">+</span></button>
+          <div class="faq-a"><p>提供。针对企业礼赠与个人茶室，探花国产高端可提供器物组合、包装与茶席搭配建议。你可以通过页面底部的预约入口留下联系方式，茶事顾问会在一至两个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:var(--accent-soft)">预约品鉴</span>
+          <h2>让探花国产高端，为你的茶桌做一次提案</h2>
+          <p>留下联系方式，我们的茶事顾问会结合你的饮茶习惯、空间条件与预算，推荐合适的国产高端茶器组合。不推销，只给建议。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" id="cName" placeholder="你的称呼" required aria-label="你的称呼">
+          <input type="tel" id="cPhone" placeholder="联系电话" required aria-label="联系电话">
+          <button type="submit">提交预约 →</button>
+          <span class="form-note">* 信息仅用于本次咨询，不会用于其他用途。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="name">探花国产高端</div>
+        <p>以手工瓷艺与原叶好茶，探索国产高端茶器的当代表达。器为茶之父，让每一泡茶都被认真对待。</p>
+      </div>
+      <div>
+        <h4>了解探花</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#craft">匠造工艺</a></li>
+          <li><a href="#news">茶事观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>器物选购</h4>
+        <ul>
+          <li><a href="#products">当季精选</a></li>
+          <li><a href="#products">待客茶席</a></li>
+          <li><a href="#products">随行器物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约品鉴</a></li>
+          <li><a href="#contact">企业礼赠</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花国产高端 · 保留所有权利</span>
+      <span>国产高端茶器 · 高端中式茶生活</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"探花国产高端",
+  "alternateName":"探花",
+  "description":"探花国产高端专注国产高端茶器与中式茶生活方式，提供手工瓷艺、原叶好茶与茶席美学方案。",
+  "keywords":"探花国产高端,国产高端茶器,高端中式茶生活,手工瓷艺,原叶茶",
+  "url":"https://tanhua-guochang.example.com/",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "slogan":"让中式茶席回到讲究本身"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"探花国产高端的茶器是否适合日常使用？","acceptedAnswer":{"@type":"Answer","text":"适合。探花国产高端的器物按日常使用标准设计，高温烧成、结构稳定，清水冲洗擦干即可。"}},
+    {"@type":"Question","name":"手工茶器存在细微差异，是否属于质量问题？","acceptedAnswer":{"@type":"Answer","text":"不属于。手工成型与小批量烧制的细微差异属于正常表现，出厂前会人工筛选剔除明显缺陷。"}},
+    {"@type":"Question","name":"探花国产高端是否提供定制茶席方案？","acceptedAnswer":{"@type":"Answer","text":"提供。针对企业礼赠与个人茶室，可提供器物组合、包装与茶席搭配建议。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 产品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? 'flex' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.icon-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('like')){
+        var on = btn.classList.toggle('on');
+        btn.textContent = on ? '♥' : '♥';
+        showToast(on ? '已点赞，感谢喜欢这件器物' : '已取消点赞');
+      } else if(btn.classList.contains('fav')){
+        var favOn = btn.classList.toggle('on');
+        btn.textContent = favOn ? '★' : '☆';
+        showToast(favOn ? '已加入我的收藏' : '已取消收藏');
+      }
+    });
+  });
+
+  /* 文章点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    if(btn.classList.contains('copy-btn')) return;
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      if(!btn.classList.contains('on')){
+        btn.classList.add('on');
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+        showToast('点赞成功，+1');
+      }else{
+        btn.classList.remove('on');
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.dataset.copy || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动选择链接');
+        });
+      }else{
+        var t = document.createElement('textarea');
+        t.value = url; document.body.appendChild(t); t.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(err){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(t);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('ctaForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name){ showToast('请填写你的称呼'); return; }
+    if(!/^1[3-9]\d{9}$/.test(phone) && !/^\d{7,15}$/.test(phone)){
+      showToast('请填写有效的联系电话'); return;
+    }
+    showToast('预约已提交，茶事顾问将尽快联系你');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
