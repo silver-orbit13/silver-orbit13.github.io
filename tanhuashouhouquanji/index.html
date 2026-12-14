@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花瘦猴全集_探花瘦猴作品合集_探花瘦猴经典系列回顾</title>
+<meta name="description" content="探花瘦猴全集官网，收录探花瘦猴经典作品合集与系列回顾，梳理创作脉络、代表片段与观众口碑，带你完整了解探花瘦猴的表演风格与成长轨迹。">
+<meta name="keywords" content="探花瘦猴全集,探花瘦猴作品合集,探花瘦猴经典系列">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://example.com/tanhua-shouhou-quanji">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e08a3c;
+  --accent-soft:#f2c088;
+  --ink:#1c2430;
+  --ink-soft:#4a5666;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,95,.09);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav.main{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf1f7;color:var(--brand);outline:none}
+.menu-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:3px solid var(--accent-soft)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(47,111,143,.28),transparent 65%),
+    linear-gradient(135deg,#162c48 0%,#1f3a5f 45%,#2a4e6e 100%);
+  color:#eef4fa;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.28;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{margin-top:1rem;color:#c6d6e4;font-size:clamp(.96rem,1.3vw,1.06rem);max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.42rem;border-radius:11px;padding:.66rem 1.15rem;
+  font-size:.95rem;font-weight:700;border:1px solid transparent;cursor:pointer;transition:.2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#25180a}
+.btn-primary:hover{background:#eda152;color:#25180a;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:#dce8f2;border-color:rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.82rem;color:#b7cadb;margin-top:.6rem}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem;border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem}
+.hero-stats b{display:block;font-size:1.32rem;color:#fff;line-height:1.2}
+.hero-stats small{color:#a9bfd2;font-size:.8rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);background:#e7f0f6;border-radius:99px;padding:.22rem .7rem;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.34rem,2.4vw,1.85rem);line-height:1.35;color:var(--brand);font-weight:800}
+h3{font-size:1.06rem;color:var(--brand);font-weight:800;margin-bottom:.45rem}
+.sec-head p{margin-top:.6rem;color:var(--ink-soft);font-size:.97rem}
+p{margin-bottom:.85rem}
+.muted{color:var(--ink-soft)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-3px);box-shadow:0 14px 32px rgba(31,58,95,.15);border-color:#c7d8e6}
+.card p:last-child{margin-bottom:0}
+.card .tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:#8a4a12;background:#fbead9;
+  border-radius:99px;padding:.14rem .6rem;margin-bottom:.6rem;
+}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid #cfdde9}
+.tl-item{position:relative;padding:0 0 1.35rem 1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.5rem;width:.78rem;height:.78rem;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.tl-item b{color:var(--brand);display:block;font-size:.98rem}
+.tl-item span{font-size:.86rem;color:#8a4a12;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid #c9d8e5;background:#fff;color:var(--ink-soft);border-radius:99px;
+  padding:.38rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.empty-tip{display:none;padding:1rem;border:1px dashed #c3d4e2;border-radius:12px;color:var(--ink-soft);background:#fbfdff}
+.empty-tip.show{display:block}
+
+/* episodes */
+.ep{
+  display:grid;grid-template-columns:118px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:.85rem;box-shadow:var(--shadow);transition:.22s;
+}
+.ep:hover{transform:translateY(-2px);border-color:#c7d8e6}
+.ep img{border-radius:9px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.ep .meta{font-size:.79rem;color:#7d8b9b;margin-bottom:.2rem}
+.ep h3{margin-bottom:.28rem;font-size:1rem}
+.ep p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5rem}
+.ep-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini{
+  border:1px solid #cfdde9;background:#fff;border-radius:9px;padding:.28rem .62rem;font-size:.82rem;
+  font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:.18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdeee0;border-color:var(--accent);color:#a1500d}
+.mini.saved{background:#e7f0f6;border-color:var(--brand-2);color:var(--brand)}
+.mini:focus-visible{outline:3px solid var(--accent-soft);outline-offset:1px}
+
+/* quote / prose */
+.prose{max-width:72ch}
+.prose p{color:#33404f;font-size:1rem}
+.pull{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;
+  padding:.9rem 1.1rem;margin:1.2rem 0;color:var(--brand);font-weight:600;box-shadow:var(--shadow);
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;cursor:pointer;
+  padding:.95rem 1.05rem;font-size:.98rem;font-weight:800;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px}
+.faq-q .arrow{transition:transform .22s;color:var(--accent);font-size:1.05rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.05rem}
+.faq-item.open .faq-a{padding-bottom:.95rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#1f3a5f,#2f6f8f);color:#eaf3fa;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c8dbe9;margin-bottom:0}
+.cta .btn-primary{justify-self:end}
+
+/* footer */
+footer.site{background:#132a44;color:#b9cbdb;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+footer.site a{color:#b9cbdb;font-size:.9rem;display:block;padding:.16rem 0}
+footer.site a:hover{color:var(--accent-soft)}
+footer.site p{font-size:.88rem;color:#93a9bd}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ba2b6}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#14273e;color:#eaf3fa;padding:.64rem 1.1rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+  max-width:84vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;z-index:100;
+  box-shadow:0 8px 22px rgba(31,58,95,.35);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid var(--accent-soft)}
+
+dialog.modal{
+  border:none;border-radius:16px;padding:0;width:min(520px,92vw);
+  box-shadow:0 24px 60px rgba(10,24,40,.4);background:#fff;color:var(--ink);
+}
+dialog.modal::backdrop{background:rgba(12,26,44,.55)}
+.modal-inner{padding:1.4rem 1.5rem}
+.modal-inner h2{font-size:1.15rem;margin-bottom:.5rem}
+.modal-inner p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1.05rem;font-weight:700;cursor:pointer;font-family:inherit;font-size:.9rem;
+}
+.modal-close:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:460px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta .btn-primary{justify-self:start}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;flex-direction:column;
+    box-shadow:0 14px 26px rgba(31,58,95,.12);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.6rem .7rem;font-size:.95rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .ep{grid-template-columns:96px 1fr;gap:.75rem}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="探花瘦猴全集首页">
+      <span class="dot" aria-hidden="true"></span>探花瘦猴全集
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav class="main" id="mainNav" aria-label="站内导航">
+      <a href="#intro">全集概览</a>
+      <a href="#road">创作脉络</a>
+      <a href="#works">精选合集</a>
+      <a href="#review">风格解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于本站</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">探花瘦猴全集：<span>把一整条作品线，一次看完整</span></h1>
+        <p class="lead">从最早期的短片段，到逐渐成型的系列结构，探花瘦猴全集把零散的记忆重新排成一条清晰的时间线。这里按年代、题材与阶段整理作品合集，方便你按兴趣逐段回看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入精选合集</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><small>整理阶段</small></div>
+          <div><b>48</b><small>合集条目</small></div>
+          <div><b>6</b><small>风格切面</small></div>
+          <div><b>2019—2026</b><small>时间跨度</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=880&q=70" alt="探花瘦猴全集的影像档案架与观影氛围，象征作品合集的整理与回看" loading="lazy" width="880" height="660">
+        <figcaption>探花瘦猴全集档案视图：按年份与题材归档，便于逐段检索。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">全集概览</span>
+        <h2 id="introTitle">为什么需要一个「全集」视角</h2>
+        <p>单条内容看的是笑点，整条作品线看的是节奏与变化。探花瘦猴全集的整理逻辑，正是把片段放回它原本的位置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">结构</span>
+          <h3>按年份排序，不按热度排序</h3>
+          <p>热度会随时间漂移，年份不会。全集以时间为轴，早期作品的朴素感与后期的成熟节奏形成对照，能看清表演方式如何一步步稳定下来。</p>
+        </article>
+        <article class="card">
+          <span class="tag">题材</span>
+          <h3>把相似桥段放在一起比较</h3>
+          <p>同一类情境在不同阶段被反复处理，细节的取舍差别最能说明问题。合集把相近题材并列，方便横向对照，而不是被推荐流打散。</p>
+        </article>
+        <article class="card">
+          <span class="tag">节奏</span>
+          <h3>单元长度决定观感</h3>
+          <p>短单元强调即时反馈，长单元依赖铺垫。探花瘦猴全集中，长度变化与内容密度基本同步，回看时更容易体会剪辑上的取舍。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="road" class="alt" aria-labelledby="roadTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作脉络</span>
+        <h2 id="roadTitle">探花瘦猴作品合集的四个阶段</h2>
+        <p>把零散条目放回时间线，会看到一条从试探到定型的路径。以下阶段划分用于整理，不改变作品本身的顺序。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>第一阶段 · 起步</span>
+          <b>试探期：片段式表达</b>
+          <p class="muted">单元偏短，结构简单，靠单个情境撑起全部注意力。此阶段的价值在于原始感，动作与反应都还没有被模式化。</p>
+        </div>
+        <div class="tl-item">
+          <span>第二阶段 · 成形</span>
+          <b>成型期：固定搭档与固定开场</b>
+          <p class="muted">开始出现可辨识的开场方式与节拍习惯，观众能在几秒内判断「这是不是熟悉的那一类」。探花瘦猴全集在这一段开始有系列感。</p>
+        </div>
+        <div class="tl-item">
+          <span>第三阶段 · 扩展</span>
+          <b>扩展期：题材外延与场景变化</b>
+          <p class="muted">场景不再局限于单一环境，题材向外延伸。内容密度提高，对前后呼应和收尾处理的要求也随之上升。</p>
+        </div>
+        <div class="tl-item">
+          <span>第四阶段 · 整理</span>
+          <b>沉淀期：回看与重排</b>
+          <p class="muted">作品数量足够后，重点转向归档与回看。探花瘦猴经典系列的整理工作，多数发生在这一阶段，强调可检索而非追新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选合集</span>
+        <h2 id="worksTitle">按题材筛选探花瘦猴经典系列</h2>
+        <p>点选下方标签可即时过滤条目，选择「全部」恢复完整列表。收藏与点赞状态会在本次浏览中保留。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="daily" type="button">日常情境</button>
+        <button class="chip" data-filter="street" type="button">街头互动</button>
+        <button class="chip" data-filter="dialog" type="button">对话节奏</button>
+        <button class="chip" data-filter="classic" type="button">经典单元</button>
+      </div>
+
+      <div class="grid-2" id="epList">
+        <article class="ep" data-cat="daily classic">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴全集中日常情境单元的取景氛围，室内暖光与镜头视角" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2019 · 日常情境 · 02:14</div>
+            <h3>开场三秒的定点</h3>
+            <p>最早的定点式开场，信息给得极少，靠动作本身推进。回看时能发现后来许多习惯的雏形。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="开场三秒的定点">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="street daily">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴全集街头互动单元的街道场景，人流与自然光线" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2020 · 街头互动 · 03:41</div>
+            <h3>路人视角的第一反应</h3>
+            <p>场景从室内移到街头，环境噪音变成节奏的一部分。反应的真实度决定整段的可信感。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="216">👍 <span>216</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="路人视角的第一反应">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="dialog classic">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴作品合集中的对话场景，两人面对镜头的谈话构图" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2021 · 对话节奏 · 04:08</div>
+            <h3>一来一回的留白</h3>
+            <p>停顿被刻意保留，语速并不快，但信息交接清楚。探花瘦猴全集中这段常被当作节奏范例。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="342">👍 <span>342</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="一来一回的留白">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="street dialog">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴经典系列中的街头对话取景，夜色下的城市灯光" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2022 · 街头互动 · 05:02</div>
+            <h3>夜间场景的声画关系</h3>
+            <p>低照度环境下画面信息减少，声音承担更多叙述。合集中的这类单元更依赖剪辑点。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="189">👍 <span>189</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="夜间场景的声画关系">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴全集中日常记录单元的场景，桌面与笔记的静物构图" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2023 · 日常情境 · 02:56</div>
+            <h3>把闲聊剪成段落</h3>
+            <p>素材零碎，成片却完整。整理时保留了自然的停顿，没有强行压缩成高密度。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="97">👍 <span>97</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="把闲聊剪成段落">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="classic dialog">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴经典系列回顾中的影像放映场景，投影与座椅" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2024 · 经典单元 · 06:12</div>
+            <h3>长单元里的三次转折</h3>
+            <p>篇幅变长后，转折点必须明确。这段的三次转折间隔均匀，收尾干脆，是整理时的重点条目。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="453">👍 <span>453</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="长单元里的三次转折">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴作品合集街头单元的取景，城市道路与行人剪影" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2025 · 街头互动 · 03:18</div>
+            <h3>同一路口的两次回访</h3>
+            <p>相似场景在不同年份被重新拍摄，构图几乎一致，差别在反应速度与镜头距离。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="264">👍 <span>264</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="同一路口的两次回访">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="ep" data-cat="classic daily">
+          <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=360&q=65" alt="探花瘦猴全集整理工作台，笔记本与档案材料的整理场景" loading="lazy" width="360" height="270">
+          <div>
+            <div class="meta">2026 · 经典单元 · 04:44</div>
+            <h3>归档之后的重新排序</h3>
+            <p>探花瘦猴全集的整理并非一次完成。新条目加入后，原有排序会被重新讨论，标准始终是可读性。</p>
+            <div class="ep-actions">
+              <button class="mini like" type="button" data-count="311">👍 <span>311</span></button>
+              <button class="mini save" type="button">☆ 收藏</button>
+              <button class="mini copy" type="button" data-label="归档之后的重新排序">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">当前标签下暂无条目，切换其他题材试试。</div>
+    </div>
+  </section>
+
+  <section id="review" class="alt" aria-labelledby="reviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">风格解析</span>
+        <h2 id="reviewTitle">探花瘦猴经典系列为什么耐看</h2>
+        <p>把这些作品当作一条连续的线来看，会发现稳定感来自几个不显眼的处理习惯。</p>
+      </div>
+      <div class="grid-2">
+        <div class="prose">
+          <h3>一、信息给得慢，但不含糊</h3>
+          <p>很多单元并不急于在第一秒交出全部信息。观众先看到环境，再看到动作，最后才明白情境。这种顺序让回看变得有空间，第二遍能看到第一次漏掉的细节。</p>
+          <p>探花瘦猴全集的整理保留了这种节奏，没有把长段落剪成高频短切。慢并非拖沓，而是把理解的时间留出来。</p>
+          <h3>二、场景选择服务于内容</h3>
+          <p>日常情境用平整的光线和规整的构图，街头互动则接受噪音与不完美的取景。场景不是装饰，它直接决定了内容的可信程度。作品合集里这种对应关系相当明显。</p>
+          <div class="pull">一条作品线是否成立，看的不是单条有多亮，而是相邻两条之间有没有承接。</div>
+          <h3>三、收尾比开场更用力</h3>
+          <p>开场可以自然发生，收尾必须被设计。多数经典单元在最后几秒完成情绪落地，停顿的位置几乎一致。这种一致性让系列可辨识，也让合集在连续播放时不会散掉。</p>
+        </div>
+        <div class="prose">
+          <h3>四、重复不是缺点</h3>
+          <p>同类情境被反复拍摄，是系列作品的常态。关键在于每次保留了什么、舍弃了什么。探花瘦猴经典系列中，重复段落之间的差异常常只有一两个动作，却足以改变观感。</p>
+          <h3>五、剪辑点决定密度</h3>
+          <p>素材相同，剪辑不同，密度差一倍。合集中可以清楚看到剪辑思路的演变：前期依靠物理动作衔接，后期更依赖语言节奏与视线方向。</p>
+          <h3>六、观看体验的层次</h3>
+          <p>第一层是即时反应，第二层是结构，第三层是习惯。探花瘦猴全集能支撑三层观看，原因在于它没有被剪成只服务于第一层的形态。整理这份合集的初衷，也正在于此。</p>
+          <p>如果你只想快速浏览，可按题材筛选；如果打算完整回看，建议按年代顺序推进，前后对照会更明显。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于探花瘦猴全集的问答</h2>
+        <p>点击问题可展开答案，再次点击收起。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">探花瘦猴全集按什么标准排序？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>以时间为主轴，同一时间段内按题材归类。热度不作为排序依据，避免早期作品因为数字偏低而被挤到末尾。个别条目会因内容衔接关系做小幅调整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一题材会出现多个版本？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>系列作品常有重拍与补拍，角度、长度与剪辑点都不相同。合集把相近版本并列，是为了方便比较处理方式的差异，而不是重复收录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存多久？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>本次浏览过程中会一直保留，刷新页面后恢复初始状态。点赞数字会即时加一，再次点击可取消，属于前端交互演示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何快速找到某个阶段的条目？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>使用「精选合集」上方的题材筛选，或直接通过导航跳转到「创作脉络」查看阶段划分，再回到合集按标签定位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面内容会持续更新吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>会。新条目加入后，原有的阶段划分可能被重新讨论。整理标准始终围绕可读性与可检索性，不以数量为目标。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">关于本站</span>
+        <h2 id="aboutTitle">一份克制的作品索引</h2>
+      </div>
+      <div class="cta">
+        <div>
+          <h2>把「看过」变成「整理过」</h2>
+          <p>探花瘦猴全集是一个以整理为核心的索引页。它不做推荐算法，不追热点排序，只把条目放回它们本来的位置。如果你也在回看这些作品，希望这份索引能省下一些翻找的时间。</p>
+        </div>
+        <button class="btn btn-primary" id="aboutBtn" type="button">查看整理说明</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>探花瘦猴全集</h3>
+        <p>作品索引与阶段整理。以年份为轴，以题材为列，强调可检索与可回看，适合完整浏览而非碎片浏览。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#intro">全集概览</a>
+        <a href="#road">创作脉络</a>
+        <a href="#works">精选合集</a>
+        <a href="#review">风格解析</a>
+      </div>
+      <div>
+        <h3>关联内容</h3>
+        <a href="#works">探花瘦猴经典系列</a>
+        <a href="#road">探花瘦猴作品合集</a>
+        <a href="#faq">探花瘦猴全集问答</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探花瘦猴全集 · 作品索引页</span>
+      <span>内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="modal" id="aboutModal" aria-labelledby="aboutModalTitle">
+  <div class="modal-inner">
+    <h2 id="aboutModalTitle">整理说明</h2>
+    <p>本页条目按年份与题材双重维度归档，阶段划分用于辅助理解创作脉络，不改变作品原有顺序。点赞、收藏与复制均为页面内的交互演示，状态仅保留在当前浏览会话中。</p>
+    <p>如发现条目归类有误，欢迎通过页脚入口反馈，我们会在下一次整理时重新核对。</p>
+    <button class="modal-close" id="aboutClose" type="button">我知道了</button>
+  </div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花瘦猴全集",
+  "alternateName": "探花瘦猴作品合集",
+  "url": "https://example.com/tanhua-shouhou-quanji",
+  "description": "探花瘦猴全集，收录探花瘦猴经典作品合集与系列回顾，梳理创作脉络与表演风格。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花瘦猴全集整理组"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var eps = document.querySelectorAll('.ep');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      eps.forEach(function(ep){
+        var cats = (ep.getAttribute('data-cat') || '').split(/\s+/);
+        var ok = (f === 'all') || cats.indexOf(f) !== -1;
+        ep.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    var span = btn.querySelector('span');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本次收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.getAttribute('data-label') || '探花瘦猴全集';
+      var link = window.location.origin + window.location.pathname + '#' + encodeURIComponent(label);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + label);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '探花瘦猴全集 · 作品索引', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('分享提示：已生成分享链接，可复制地址发送');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 16) + 'px' : '0px';
+    });
+  });
+
+  /* 关于弹窗 */
+  var modal = document.getElementById('aboutModal');
+  document.getElementById('aboutBtn').addEventListener('click', function(){
+    if(typeof modal.showModal === 'function'){ modal.showModal(); }
+    else { showToast('当前浏览器不支持弹窗组件'); }
+  });
+  document.getElementById('aboutClose').addEventListener('click', function(){
+    if(typeof modal.close === 'function'){ modal.close(); }
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal && typeof modal.close === 'function'){ modal.close(); }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
