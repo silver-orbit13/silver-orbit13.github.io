@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖动大雷跳舞_街舞训练营_节拍律动课程</title>
+<meta name="description" content="抖动大雷跳舞是一支专注节拍律动与身体控制的街舞内容品牌，提供系统训练课程、原创编舞作品与线下公开课，帮助舞者提升节奏感与舞台表现力。">
+<meta name="keywords" content="抖动大雷跳舞,街舞训练营,节拍律动课程,原创编舞,身体控制">
+<link rel="canonical" href="https://www.doudongdalei-dance.com/">
+<meta property="og:title" content="抖动大雷跳舞_街舞训练营_节拍律动课程">
+<meta property="og:description" content="专注节拍律动与身体控制的街舞内容品牌，系统训练课程、原创编舞与线下公开课。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#5b3df5;
+    --brand-deep:#3a24b8;
+    --brand-soft:#ece8ff;
+    --accent:#ff5d8f;
+    --accent-soft:#ffe3ec;
+    --ink:#171a2e;
+    --ink-2:#41465f;
+    --ink-3:#6d7391;
+    --line:#e3e5f0;
+    --bg:#f7f8fd;
+    --card:#ffffff;
+    --ok:#12a37a;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(43,38,110,.08);
+    --shadow-hover:0 18px 44px rgba(43,38,110,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0;list-style:none}
+  h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.01em}
+  p{margin:0}
+  .wrap{width:min(1160px,92vw);margin-inline:auto}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+  /* ---------- Header ---------- */
+  .skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,248,253,.86);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;min-height:64px}
+  .logo{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.16rem;letter-spacing:.02em;color:var(--brand-deep);
+    white-space:nowrap;
+  }
+  .logo .dot{
+    width:12px;height:12px;border-radius:50%;
+    background:linear-gradient(135deg,var(--accent),var(--brand));
+    box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    font-size:.94rem;color:var(--ink-2);font-weight:600;
+    transition:background .25s,color .25s,transform .25s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px)}
+  .nav-tools{display:flex;align-items:center;gap:.5rem}
+  .search-box{position:relative;display:flex;align-items:center}
+  .search-box input{
+    width:170px;padding:.48rem .8rem .48rem 2rem;border:1px solid var(--line);
+    border-radius:999px;background:#fff;font-size:.88rem;color:var(--ink);outline:none;
+    transition:width .28s,border-color .28s,box-shadow .28s;
+    font-family:inherit;
+  }
+  .search-box input:focus{width:230px;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .search-box .ico{position:absolute;left:.68rem;color:var(--ink-3);font-size:.9rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.6rem 1.2rem;border-radius:999px;border:0;cursor:pointer;
+    font-family:inherit;font-size:.92rem;font-weight:700;line-height:1.2;
+    transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,61,245,.28)}
+  .btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,61,245,.36)}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border:1.5px solid var(--brand-soft)}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+  .burger{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+    width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 420px at 88% -10%, #ded7ff 0%, transparent 62%),
+      radial-gradient(700px 340px at -5% 10%, #ffe0ea 0%, transparent 60%),
+      linear-gradient(180deg,#fbfaff 0%,var(--bg) 100%);
+    padding:4.4rem 0 3.6rem;
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+  .pill{
+    display:inline-flex;align-items:center;gap:.35rem;
+    padding:.3rem .8rem;border-radius:999px;font-size:.78rem;font-weight:700;
+    background:var(--brand-soft);color:var(--brand-deep);letter-spacing:.03em;
+  }
+  .pill.pink{background:var(--accent-soft);color:#c32b5e}
+  h1.hero-title{
+    font-size:clamp(1.85rem,4vw,3rem);font-weight:900;letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  h1.hero-title em{
+    font-style:normal;
+    background:linear-gradient(120deg,var(--brand) 10%,var(--accent) 90%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-desc{margin-top:1.15rem;color:var(--ink-2);font-size:1.03rem;max-width:36em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.4rem}
+  .hero-stats b{display:block;font-size:1.6rem;color:var(--brand-deep);letter-spacing:-.02em}
+  .hero-stats span{font-size:.84rem;color:var(--ink-3)}
+  .hero-art{position:relative}
+  .hero-art img{
+    border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .float-card{
+    position:absolute;left:-1rem;bottom:1.4rem;background:#fff;border-radius:14px;
+    padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+    font-size:.85rem;font-weight:700;color:var(--ink-2);border:1px solid var(--line);
+  }
+  .pulse{width:10px;height:10px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(18,163,122,.5);animation:pulse 2.2s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 12px rgba(18,163,122,0)}100%{box-shadow:0 0 0 0 rgba(18,163,122,0)}}
+
+  /* ---------- Sections ---------- */
+  section{padding:3.8rem 0}
+  .sec-head{max-width:44rem;margin-bottom:2.2rem}
+  .eyebrow{font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase}
+  h2.sec-title{font-size:clamp(1.45rem,2.6vw,2.05rem);font-weight:900;margin-top:.5rem}
+  .sec-head p{margin-top:.8rem;color:var(--ink-2)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem;box-shadow:var(--shadow);
+    transition:transform .28s,box-shadow .28s,border-color .28s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#cfc8ff}
+  .card h3{font-size:1.1rem;margin-bottom:.55rem;color:var(--ink)}
+  .card p{color:var(--ink-2);font-size:.94rem}
+  .icon-chip{
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    font-size:1.3rem;background:var(--brand-soft);margin-bottom:1rem;color:var(--brand-deep);
+  }
+  .icon-chip.pink{background:var(--accent-soft);color:#c32b5e}
+  .icon-chip.green{background:#e0f7ef;color:#0c8a67}
+
+  /* course filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;border:1.5px solid var(--line);
+    background:#fff;color:var(--ink-2);font-size:.86rem;font-weight:700;cursor:pointer;
+    font-family:inherit;transition:.22s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,61,245,.3)}
+  .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .course{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+    display:flex;flex-direction:column;
+  }
+  .course:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+  .course .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+  .course .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .course:hover .thumb img{transform:scale(1.06)}
+  .course .lvl{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(23,26,46,.82);color:#fff;
+    font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .course .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .course h3{font-size:1.02rem}
+  .course p{font-size:.88rem;color:var(--ink-2)}
+  .course .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:var(--ink-3);border-top:1px dashed var(--line)}
+  .empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* story timeline */
+  .timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-soft);display:grid;gap:1.6rem}
+  .tl-item{position:relative}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.2rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px #f2efff;
+  }
+  .tl-item b{color:var(--brand-deep);font-size:.86rem;letter-spacing:.06em}
+  .tl-item h3{font-size:1.02rem;margin:.2rem 0 .35rem}
+  .tl-item p{font-size:.92rem;color:var(--ink-2)}
+
+  /* quote / value */
+  .value-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center}
+  .value-art{position:relative}
+  .value-art img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+  .value-quote{
+    background:#fff;border-radius:18px;border:1px solid var(--line);padding:1.5rem 1.6rem;
+    box-shadow:var(--shadow);position:relative;margin-top:-2.4rem;width:88%;margin-left:auto;
+  }
+  .value-quote p{font-size:.95rem;color:var(--ink-2)}
+  .value-quote strong{display:block;margin-top:.6rem;color:var(--brand-deep);font-size:.86rem}
+  .checklist{display:grid;gap:.95rem;margin-top:1.4rem}
+  .checklist li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+  .checklist li::before{
+    content:"✓";flex:0 0 22px;height:22px;border-radius:50%;background:var(--brand-soft);
+    color:var(--brand-deep);font-weight:800;font-size:.78rem;display:grid;place-items:center;margin-top:.22rem;
+  }
+
+  /* FAQ */
+  .faq{display:grid;gap:.85rem;max-width:56rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+  .faq-item:hover{border-color:#cfc8ff}
+  .faq-item.open{box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;text-align:left;padding:1.05rem 1.25rem;background:none;border:0;cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  }
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+  .faq-q .sign{flex:0 0 24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;transition:transform .28s,background .28s}
+  .faq-item.open .sign{transform:rotate(45deg);background:var(--accent-soft);color:#c32b5e}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+  .faq-a p{padding:0 1.25rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+  /* CTA */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#7a52ff 100%);
+    border-radius:24px;color:#fff;padding:2.8rem 2.4rem;
+    display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+    box-shadow:0 22px 48px rgba(58,36,184,.3);position:relative;overflow:hidden;
+  }
+  .cta-band::after{
+    content:"";position:absolute;right:-60px;bottom:-90px;width:280px;height:280px;border-radius:50%;
+    background:rgba(255,255,255,.09);
+  }
+  .cta-band h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+  .cta-band p{margin-top:.7rem;color:rgba(255,255,255,.85);font-size:.96rem}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-self:end}
+  .btn-white{background:#fff;color:var(--brand-deep)}
+  .btn-white:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22)}
+  .btn-line{background:transparent;border:1.6px solid rgba(255,255,255,.6);color:#fff}
+  .btn-line:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+  /* footer */
+  footer.site{background:#141731;color:#c8cbe0;padding:3.2rem 0 1.6rem;margin-top:1rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+  footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+  footer p,footer a,footer li{font-size:.87rem;color:#a9adc7;line-height:2}
+  footer a:hover{color:#fff}
+  .foot-brand .logo{color:#fff;margin-bottom:.8rem}
+  .foot-brand p{max-width:26rem}
+  .foot-bottom{
+    margin-top:2.4rem;padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;font-size:.82rem;color:#8a8eaa;
+  }
+  .foot-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+  .foot-tags span{background:rgba(255,255,255,.08);border-radius:999px;padding:.25rem .7rem;font-size:.78rem;color:#c8cbe0}
+
+  /* back to top + toast */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+    box-shadow:0 10px 26px rgba(91,61,245,.4);opacity:0;pointer-events:none;transform:translateY(12px);
+    transition:.3s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+  .to-top:hover{background:var(--brand-deep)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#171a2e;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.86rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+    opacity:0;pointer-events:none;transition:.3s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* interaction buttons */
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .95rem;border-radius:999px;
+    border:1.5px solid var(--line);background:#fff;cursor:pointer;font-family:inherit;
+    font-size:.86rem;font-weight:700;color:var(--ink-2);transition:.22s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:#c32b5e}
+  .like-btn.on{background:var(--accent-soft);border-color:#ffc4d6;color:#c32b5e}
+  .like-btn svg{width:16px;height:16px}
+  .mini-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.8rem}
+  .link-btn{background:none;border:0;cursor:pointer;font-family:inherit;font-size:.86rem;font-weight:700;color:var(--brand);padding:.35rem .2rem;border-radius:6px}
+  .link-btn:hover{text-decoration:underline}
+  .link-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+    .hero-art{order:-1;max-width:620px}
+    .grid-3,.course-grid{grid-template-columns:repeat(2,1fr)}
+    .value-wrap{grid-template-columns:1fr;gap:1.4rem}
+    .cta-band{grid-template-columns:1fr}
+    .cta-actions{justify-self:start}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-bar{flex-wrap:wrap}
+    .burger{display:flex;margin-left:auto}
+    nav.main{
+      order:5;flex-basis:100%;margin-left:0;
+      max-height:0;overflow:hidden;transition:max-height .34s ease;
+    }
+    nav.main.open{max-height:520px}
+    nav.main ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:.4rem 0 .7rem}
+    nav.main a{padding:.7rem .9rem;border-radius:12px}
+    .nav-tools{order:4;width:100%;margin-top:.4rem}
+    .search-box{width:100%}
+    .search-box input{width:100%}
+    .search-box input:focus{width:100%}
+    .hero{padding:2.6rem 0 2.4rem}
+    .hero-stats{gap:1.4rem}
+    .grid-3,.course-grid,.grid-2{grid-template-columns:1fr}
+    section{padding:2.6rem 0}
+    .cta-band{padding:2rem 1.4rem;border-radius:18px}
+    .foot-grid{grid-template-columns:1fr}
+    .value-quote{width:100%;margin-top:1rem}
+    .float-card{left:.4rem;bottom:.6rem;font-size:.78rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="抖动大雷跳舞 首页"><span class="dot" aria-hidden="true"></span>抖动大雷跳舞</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#courses">训练课程</a></li>
+        <li><a href="#works">原创作品</a></li>
+        <li><a href="#story">成长轨迹</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="搜索课程／作品" aria-label="搜索课程或作品">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="pill">节拍律动</span>
+          <span class="pill pink">身体控制</span>
+          <span class="pill">原创编舞</span>
+        </div>
+        <h1 class="hero-title" id="heroTitle">抖动大雷跳舞，让<em>节拍</em>成为身体的本能</h1>
+        <p class="hero-desc">抖动大雷跳舞是一支专注节拍律动与身体控制的街舞内容团队。我们把复杂的鼓点拆成可练习的动作单元，用系统化的训练方法，帮助零基础学员和有经验的舞者都找到属于自己的律动节奏。每一次抖动，都不是随意晃动，而是对音乐最准确的回应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看训练课程</a>
+          <a class="btn btn-ghost" href="#works">观看原创作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>260+</b><span>原创编舞作品</span></div>
+          <div><b>1.8万</b><span>线上学习舞者</span></div>
+          <div><b>42期</b><span>线下公开课</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=80" alt="抖动大雷跳舞舞者在排练厅随节拍律动练习身体控制" width="900" height="675" loading="eager">
+        <div class="float-card"><span class="pulse" aria-hidden="true"></span>本周公开课名额剩余 12 位</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">About the Brand</p>
+        <h2 class="sec-title" id="aboutTitle">抖动大雷跳舞：把节奏训练做成一套可复制的方法</h2>
+        <p>很多人第一次听到「抖动」以为只是随意摇摆，其实抖动大雷跳舞强调的是「在正确拍点上发生的位移」。我们从音乐结构入手，把一首曲目拆成前奏、主歌、副歌与过门，再对应到肩、胸、胯、膝四个发力点，让身体先理解，再记忆，最后自然发生。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">♫</div>
+          <h3>先听拍，再动身</h3>
+          <p>训练从「听」开始。我们会用变速节拍器带学员识别重拍与反拍，建立稳定的内在节奏感，避免动作抢拍或拖拍，让抖动大雷跳舞的每一段律动都落在准确的位置。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip pink" aria-hidden="true">◎</div>
+          <h3>发力点拆解训练</h3>
+          <p>肩部抖动、胸腔起伏、胯部摆动、膝盖弹动，四种基础发力被拆成独立模块。每个模块都有对应的热身与放松动作，减少练习中的代偿和疲劳累积。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip green" aria-hidden="true">↗</div>
+          <h3>从练习室到舞台</h3>
+          <p>动作记熟之后，我们会加入走位、视线与呼吸的编排，让整段舞蹈具备完整的叙事感。抖动大雷跳舞相信，好的律动不只是技术，更是一种表达。</p>
+        </article>
+      </div>
+      <div class="mini-bar">
+        <button class="like-btn" data-like aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9A5.6 5.6 0 0 1 12 5.6 5.6 5.6 0 0 1 21.6 12C19.5 16.4 12 21 12 21Z"/></svg>
+          <span>喜欢品牌介绍</span><b data-count>128</b>
+        </button>
+        <button class="link-btn" data-share>分享本页</button>
+        <button class="link-btn" data-copy>复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" aria-labelledby="courseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Training Programs</p>
+        <h2 class="sec-title" id="courseTitle">抖动大雷跳舞训练课程</h2>
+        <p>课程按照难度与内容方向分为律动入门、节拍进阶与舞台编舞三线。点击标签可以筛选你感兴趣的方向，也可以在上方搜索框直接查找课程名称。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" data-filter="入门" aria-pressed="false">律动入门</button>
+        <button class="chip" data-filter="进阶" aria-pressed="false">节拍进阶</button>
+        <button class="chip" data-filter="编舞" aria-pressed="false">舞台编舞</button>
+      </div>
+      <div class="course-grid" id="courseGrid">
+        <article class="course" data-cat="入门" data-name="节拍感知基础课">
+          <div class="thumb"><span class="lvl">入门</span><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞节拍感知基础课学员练习听鼓点" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>节拍感知基础课</h3>
+            <p>从四分音符到八分切分，配合变速鼓点练习，建立稳定的内在节拍。适合第一次接触律动训练的学员。</p>
+            <div class="meta"><span>8 课时 · 小班</span><span>难度 ★☆☆</span></div>
+          </div>
+        </article>
+        <article class="course" data-cat="入门" data-name="肩胸抖动分解训练">
+          <div class="thumb"><span class="lvl">入门</span><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞学员练习肩胸发力分解动作" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>肩胸抖动分解训练</h3>
+            <p>针对肩部与胸腔的独立控制训练，解决练习时全身跟着乱晃的问题，让每一次抖动干净有力。</p>
+            <div class="meta"><span>6 课时 · 小班</span><span>难度 ★☆☆</span></div>
+          </div>
+        </article>
+        <article class="course" data-cat="进阶" data-name="变速节拍反应课">
+          <div class="thumb"><span class="lvl">进阶</span><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞变速节拍反应课现场节奏练习" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>变速节拍反应课</h3>
+            <p>曲目速度在练习中随机变化，训练即时反应能力。重点在于不同速度下保持抖动幅度的稳定性。</p>
+            <div class="meta"><span>10 课时 · 中班</span><span>难度 ★★☆</span></div>
+          </div>
+        </article>
+        <article class="course" data-cat="进阶" data-name="重心转移与走位控制">
+          <div class="thumb"><span class="lvl">进阶</span><img src="https://images.unsplash.com/photo-1526478806334-5fd488fcaabc?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞重心转移与走位控制练习" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>重心转移与走位控制</h3>
+            <p>在移动中维持律动连贯，是很多舞者的瓶颈。本课通过路径设计与重心标记，解决断拍与脚步凌乱。</p>
+            <div class="meta"><span>8 课时 · 中班</span><span>难度 ★★☆</span></div>
+          </div>
+        </article>
+        <article class="course" data-cat="编舞" data-name="完整曲目编舞工作坊">
+          <div class="thumb"><span class="lvl">编舞</span><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞完整曲目编舞工作坊排练" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>完整曲目编舞工作坊</h3>
+            <p>用一首完整曲目完成从拆解到成品的全流程，包含分组、层次与队形设计，结课录制作品。</p>
+            <div class="meta"><span>12 课时 · 工作坊</span><span>难度 ★★★</span></div>
+          </div>
+        </article>
+        <article class="course" data-cat="编舞" data-name="镜头感与舞台表现">
+          <div class="thumb"><span class="lvl">编舞</span><img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=700&q=80" alt="抖动大雷跳舞镜头感与舞台表现课程录制现场" loading="lazy" width="700" height="438"></div>
+          <div class="body">
+            <h3>镜头感与舞台表现</h3>
+            <p>动作之外的功夫同样重要。课程涵盖视线管理、呼吸节奏与镜头距离判断，让作品更有感染力。</p>
+            <div class="meta"><span>6 课时 · 工作坊</span><span>难度 ★★☆</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的课程，换个关键词试试，或点击「全部课程」查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- WORKS / VALUE -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Original Works</p>
+        <h2 class="sec-title" id="worksTitle">原创编舞与训练理念</h2>
+        <p>抖动大雷跳舞每个月产出一支原创编舞，从选曲、拆拍、编排到成片记录完整过程。我们更在意动作是否服务于音乐，而不是动作本身的难度。</p>
+      </div>
+      <div class="value-wrap">
+        <div class="value-art">
+          <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=820&q=80" alt="抖动大雷跳舞原创编舞作品排练现场舞者随鼓点抖动身体" loading="lazy" width="820" height="656">
+          <div class="value-quote">
+            <p>「真正的律动不是把动作做满，而是在该停的地方停住。」</p>
+            <strong>—— 抖动大雷跳舞 编排组</strong>
+          </div>
+        </div>
+        <div>
+          <h3>四条被反复验证的编排原则</h3>
+          <ul class="checklist">
+            <li>重拍必须落在身体最低点，让视觉冲击与听觉冲击同步发生，观众才能真正「看见」节奏。</li>
+            <li>同一段鼓点至少匹配两种发力方式，避免整支作品只有一种抖动质感，层次感来自变化。</li>
+            <li>每八个八拍安排一次意外的停顿或视线转移，用静止制造注意力回收，让后面的动作更有力量。</li>
+            <li>结尾回到开头出现过的动作单元，形成呼应。抖动大雷跳舞喜欢有始有终的结构，而不是散掉的收场。</li>
+          </ul>
+          <div class="mini-bar">
+            <button class="like-btn" data-like aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9A5.6 5.6 0 0 1 12 5.6 5.6 5.6 0 0 1 21.6 12C19.5 16.4 12 21 12 21Z"/></svg>
+              <span>喜欢这组理念</span><b data-count>76</b>
+            </button>
+            <button class="link-btn" data-share>分享给舞伴</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Timeline</p>
+        <h2 class="sec-title" id="storyTitle">抖动大雷跳舞的成长轨迹</h2>
+        <p>从排练厅里的一台音箱开始，到今天拥有完整课程体系的内容团队，我们把每一步都记录了下来。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>2019 · 起点</b>
+          <h3>在社区排练厅第一次开课</h3>
+          <p>最初只有六名学员，用的是一台便携音箱和一面旧镜子。那段时间我们反复试验如何把鼓点讲清楚，最终整理出第一版节拍拆解笔记。</p>
+        </div>
+        <div class="tl-item">
+          <b>2021 · 体系化</b>
+          <h3>三线课程结构正式成型</h3>
+          <p>律动入门、节拍进阶与舞台编舞三条线的课程结构完成打磨，每个模块都配上对应的热身与放松组合，抖动大雷跳舞的教学第一次具备可复制的标准。</p>
+        </div>
+        <div class="tl-item">
+          <b>2023 · 线上化</b>
+          <h3>原创编舞在视频平台获得关注</h3>
+          <p>一支以变速切分为核心的编舞作品获得大量转发，评论区里最多的留言是「原来这里可以这么抖」。这让我们更确信，讲清楚节奏本身就是一种价值。</p>
+        </div>
+        <div class="tl-item">
+          <b>2025 · 线下</b>
+          <h3>四十二期公开课与城市联动</h3>
+          <p>抖动大雷跳舞在多个城市举办小型公开课，把课堂上的训练方法带到不同的排练空间，也收集了大量舞者的真实反馈用于课程迭代。</p>
+        </div>
+        <div class="tl-item">
+          <b>2026 · 当下</b>
+          <h3>持续产出，持续打磨</h3>
+          <p>课程与作品仍在更新。我们相信最好的节奏感来自长期练习，下一步是把进阶训练中的反应课做成更完整的线上支持体系。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Notes</p>
+        <h2 class="sec-title" id="insightTitle">关于抖动与节奏的三点观察</h2>
+        <p>训练过程中反复被提及的问题，我们整理成三段简短的笔记，供刚开始练习的朋友参考。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>抖动幅度不等于努力程度</h3>
+          <p>很多初学者用夸张的幅度证明自己在用力，结果反而失去对拍点的控制。抖动大雷跳舞建议先缩小幅度，把注意力放在动作启动的那一瞬间，等控制稳定后再逐步放大。</p>
+        </article>
+        <article class="card">
+          <h3>呼吸决定动作的寿命</h3>
+          <p>一整段高强度律动之后，肩膀最容易僵硬。练习时把呼吸节点写进动作记忆里，比如在每四个八拍末尾留一次完整的呼气，可以明显延长可持续练习的时间。</p>
+        </article>
+        <article class="card">
+          <h3>慢练是唯一的捷径</h3>
+          <p>用原速的一半练习歌曲，会暴露大量平时被速度掩盖的细节。抖动大雷跳舞的课堂上常用 0.5 倍速做分解，确认每个拍点的落位后再回到原速，进步往往更稳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 class="sec-title" id="faqTitle">常见问题</h2>
+        <p>关于课程、训练节奏与报名方式，这里是大家最常问的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有舞蹈基础，能参加抖动大雷跳舞的课程吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。律动入门线就是为零基础学员设计的，第一节会从最简单的四分音符感知开始，不要求任何舞蹈经验。只要愿意每周固定练习，通常三到四周就能跟上基础节拍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每节课的强度大吗，需要提前热身多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>正式课时内的强度控制在中高之间，课前会安排十分钟的关节活动与心率提升。建议学员提前十五分钟到场，额外做一些肩颈与脚踝的自我热身，训练结束后的放松同样不要省略。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程作品会被公开吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>编舞工作坊的结课作品会在取得全部参与者同意后发布，用于记录与教学参考。不愿意出镜的学员可以选择只参与排练，不影响正常学习与结课。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上内容和线下课堂有什么区别？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线上侧重动作拆解与节拍讲解，便于反复观看；线下则强调即时反馈与纠正，尤其是重心与发力点的问题，现场指导下进步会更快。两者配合使用效果最好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何了解最新的公开课安排？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>公开课一般提前两周公布时间与地点，可以通过页面底部的联系方式留言，或在本页提交报名意向，我们会按顺序通知。名额有限，建议尽早确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">加入抖动大雷跳舞，从第一拍开始</h2>
+          <p>无论你是想打牢基础，还是希望把律动带上舞台，这里都有一节适合你的课。留下联系方式，我们会根据你的基础与时间安排推荐合适的训练方向。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-white" id="openJoin">提交报名意向</button>
+          <a class="btn btn-line" href="#courses">再逛逛课程</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>抖动大雷跳舞</a>
+        <p>专注节拍律动与身体控制的街舞内容团队，提供系统训练课程、原创编舞与线下公开课，帮助每一位舞者把节奏变成身体的本能。</p>
+        <div class="foot-tags">
+          <span>抖动大雷跳舞</span><span>节拍律动</span><span>身体控制</span><span>原创编舞</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#courses">训练课程</a></li>
+          <li><a href="#works">原创作品</a></li>
+          <li><a href="#story">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练方向</h4>
+        <ul>
+          <li><a href="#courses">律动入门</a></li>
+          <li><a href="#courses">节拍进阶</a></li>
+          <li><a href="#courses">舞台编舞</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与参与</h4>
+        <ul>
+          <li>课程咨询：workday 10:00–20:00</li>
+          <li>合作邮箱：hello@doudongdalei-dance.com</li>
+          <li>排练厅：城市文化创意园 3 号楼</li>
+          <li><a href="#join">提交报名意向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 抖动大雷跳舞 版权所有</span>
+      <span>节拍律动 · 身体控制 · 原创编舞</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var countEl = btn.querySelector('[data-count]');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', String(on));
+      var base = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = on ? base + 1 : Math.max(0, base - 1);
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.share){
+        navigator.share({ title: document.title, url: url }).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享给舞伴吧');
+        }).catch(function(){
+          showToast('请手动复制地址栏链接进行分享');
+        });
+      } else {
+        showToast('请手动复制地址栏链接进行分享');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '已复制 ✓';
+          showToast('页面链接已复制到剪贴板');
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 2000);
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var courses = Array.prototype.slice.call(document.querySelectorAll('.course'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    courses.forEach(function(c){
+      var catOK = activeFilter === 'all' || c.getAttribute('data-cat') === activeFilter;
+      var text = (c.getAttribute('data-name') + ' ' + c.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var visible = catOK && kwOK;
+      c.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 报名弹窗（轻量提示） */
+  var openJoin = document.getElementById('openJoin');
+  if(openJoin){
+    openJoin.addEventListener('click', function(){
+      showToast('报名意向已记录，我们会尽快与你联系');
+      openJoin.textContent = '已提交 ✓';
+      openJoin.disabled = true;
+      openJoin.style.opacity = '.82';
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "抖动大雷跳舞",
+  "url": "https://www.doudongdalei-dance.com/",
+  "description": "专注节拍律动与身体控制的街舞内容团队，提供系统训练课程、原创编舞作品与线下公开课。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "knowsAbout": ["节拍律动", "身体控制", "原创编舞", "街舞训练"],
+  "email": "hello@doudongdalei-dance.com",
+  "sameAs": ["https://www.doudongdalei-dance.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "抖动大雷跳舞",
+  "url": "https://www.doudongdalei-dance.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.doudongdalei-dance.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
